@@ -296,6 +296,26 @@ test('switching ignores unsupported locales without changing user state', () => 
   assert.equal(environment.values.get(storageKey), undefined);
 });
 
+test('file previews switch language on the current file and link to explicit HTML pages', () => {
+  const root = 'file:///C:/Work/Portfolio%20Preview/';
+  const scriptUrl = root + 'i18n.js';
+  const ukrainian = element('a', { 'data-language': 'uk', href: 'uk/' });
+  const projects = element('a', { 'data-i18n-link': 'index.html#projects', href: '#projects' });
+  const environment = createEnvironment({
+    url: root + 'index.html?preview=1#projects',
+    scriptUrl,
+    elements: [ukrainian, projects],
+  });
+
+  const localized = root + 'index.html?preview=1&lang=uk#projects';
+  assert.equal(ukrainian.href, localized);
+  environment.api.setLanguage('uk');
+  assert.equal(environment.location.href, localized);
+  assert.equal(environment.document.documentElement.lang, 'uk');
+  assert.equal(projects.href, root + 'uk/index.html#projects');
+  assert.equal(createEnvironment({ url: localized, scriptUrl }).api.language, 'uk');
+});
+
 test('initialization is idempotent and does not duplicate click listeners', () => {
   const ukrainian = element('a', { 'data-language': 'uk', href: '/-/uk/' }, 'UK');
   const environment = createEnvironment({ elements: [ukrainian] });

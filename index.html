@@ -296,24 +296,25 @@
       </div>
 
       <div class="project-grid">
-        <article class="project-card reveal" tabindex="0">
+        <a class="project-card project-card-link reveal" href="https://play.google.com/store/apps/details?id=com.utg.prostoplayer&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-labelledby="player-card-title player-store-label" data-i18n-store-link>
           <div class="app-icon has-image">
             <img src="assets/project-icons/prosto-player.png" alt="Prosto Player app icon" data-i18n-alt="media.playerIcon">
           </div>
           <div>
             <div class="project-title">
-              <h3>Prosto Player</h3>
+              <h3 id="player-card-title">Prosto Player</h3>
               <span data-i18n="category.featured">Featured</span>
+              <span class="project-title__action-chip" id="player-store-label">Google Play</span>
             </div>
             <p data-i18n="player.description">Android media player for IPTV, radio, VOD, subscriptions, and playback-heavy user flows.</p>
             <div class="tag-row">
-              <span>Java</span><span>Android</span><span data-i18n="tag.media">Media</span>
+              <span>Java</span><span>Kotlin</span><span>Android</span><span data-i18n="tag.media">Media</span>
             </div>
             <div class="project-meta">
               <span data-i18n="tag.player">Player</span><span>IPTV/VOD</span><span>Android</span>
             </div>
           </div>
-        </article>
+        </a>
 
         <article class="project-card reveal" tabindex="0" style="--delay: 120ms">
           <div class="app-icon has-image">
@@ -361,14 +362,14 @@
             <div class="project-title">
               <h3>Pizza MA</h3>
               <span data-i18n="category.food">Food</span>
-              <a class="project-title__action-chip" href="repository-pizza.html" data-i18n-link="repository-pizza.html" aria-label="Open Pizza MA repository browser" data-i18n-aria-label="a11y.repository"><span data-i18n="pizza.repository">Open GIT</span></a>
-              <a class="project-title__action-chip" href="https://appetize.io/app/b_b36w3fxw2e2cil2r5c27hz6sh4" target="_blank" rel="noopener noreferrer" aria-label="Run Pizza MA demo on Appetize" data-i18n-aria-label="a11y.demo"><span data-i18n="pizza.demo">Run demo</span></a>
+              <a class="project-title__action-chip" href="repository-pizza.html" data-i18n-link="repository-pizza.html" aria-label="Open Pizza MA repository browser" data-i18n-aria-label="a11y.repository" data-i18n="pizza.repository">Open GIT</a>
+              <a class="project-title__action-chip" href="https://appetize.io/app/b_b36w3fxw2e2cil2r5c27hz6sh4" target="_blank" rel="noopener noreferrer" aria-label="Run Pizza MA demo on Appetize" data-i18n-aria-label="a11y.demo" data-i18n="pizza.demo">Run demo</a>
               <span class="project-title__action-chip project-title__action-chip--pwa" tabindex="0" aria-label="Pizza MA PWA options" data-i18n-aria-label="a11y.pwa">
                 PWA
                 <span class="project-title__pwa-popover" role="tooltip">
                   <strong>Pizza PWA</strong>
                   <em data-i18n="pizza.installable">Installable desktop app</em>
-                  <a href="./pwa/?install=1" hreflang="en" aria-label="Install Pizza MA PWA" data-i18n-aria-label="a11y.install"><span data-i18n="pizza.install">Install app</span></a>
+                  <a class="project-title__action-chip" href="./pwa/?install=1" hreflang="en" aria-label="Install Pizza MA PWA" data-i18n-aria-label="a11y.install" data-i18n="pizza.install">Install app</a>
                 </span>
               </span>
             </div>
@@ -382,9 +383,49 @@
           </div>
         </article>
 
+        <a class="project-card project-card-link reveal" href="https://play.google.com/store/apps/details?id=com.aectann.crocodile&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-labelledby="crocodile-card-title crocodile-store-label" data-i18n-store-link style="--delay: 480ms">
+          <div class="app-icon has-image">
+            <img src="assets/project-icons/crocodile.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <div class="project-title">
+              <h3 id="crocodile-card-title" data-i18n="crocodile.name">Crocodile</h3>
+              <span data-i18n="category.games">Games</span>
+              <span class="project-title__action-chip" id="crocodile-store-label">Google Play</span>
+            </div>
+            <p data-i18n="crocodile.description">A party game for acting out Ukrainian words. Play timed team rounds or take turns with no timer or score.</p>
+            <div class="tag-row">
+              <span>KMP</span><span>Compose</span>
+            </div>
+            <div class="project-meta">
+              <span class="project-meta__platform">Android &amp; iOS</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card project-card-link reveal" href="https://play.google.com/store/apps/details?id=com.aectann.itatemydollar&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-labelledby="dollar-card-title dollar-store-label" data-i18n-store-link style="--delay: 600ms">
+          <div class="app-icon has-image">
+            <img src="assets/project-icons/it-ate-my-dollar.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <div class="project-title">
+              <h3 id="dollar-card-title">It Ate My Dollar</h3>
+              <span data-i18n="category.games">Games</span>
+              <span class="project-title__action-chip" id="dollar-store-label">Google Play</span>
+            </div>
+            <p data-i18n="dollar.description">A vending machine eats your last dollar. Knock snacks off the shelves, sell what you collect, and buy upgrades for the next run.</p>
+            <div class="tag-row">
+              <span>Unity</span><span>C#</span><span>Clicker</span>
+            </div>
+            <div class="project-meta">
+              <span class="project-meta__platform">Cross platform</span><span>WebGL</span>
+            </div>
+          </div>
+        </a>
+
         <article class="project-card project-card--centered reveal" tabindex="0" style="--delay: 480ms">
           <div class="app-icon has-image">
-            <img src="assets/project-icons/classic-games.png" alt="Classic Games app icon" data-i18n-alt="media.gamesIcon">
+            <img src="assets/project-icons/classic-games.png" alt="Ironroost app icon" data-i18n-alt="media.gamesIcon">
           </div>
           <div>
             <div class="project-title">
@@ -396,7 +437,7 @@
               <span data-i18n="games.ticTacToe">Tic-Tac-Toe</span><span data-i18n="games.snake">Snake</span><span data-i18n="games.tanks">Tanks 1990</span>
             </div>
             <div class="project-meta">
-              <span data-i18n="category.games">Games</span><span data-i18n="games.arcade">Arcade</span><span>Android</span>
+              <span data-i18n="category.games">Games</span><span data-i18n="games.arcade">Arcade</span><span>Android &amp; iOS</span>
             </div>
           </div>
         </article>
@@ -490,6 +531,66 @@
           <div class="showcase-copy">
             <h3 data-i18n="showcase.pizzaTitle">Smooth animations make the difference</h3>
             <p data-i18n="showcase.pizza">The pizza app guides users from the catalog to product selection and checkout. The focus is on performance, animations, clear product details, and a simple path to placing an order.</p>
+          </div>
+        </article>
+
+        <article class="project-showcase reveal" id="crocodile-showcase" style="--delay: 480ms">
+          <div class="showcase-video" role="group" aria-label="Crocodile screenshots" data-i18n-aria-label="media.crocodileSlideshow">
+            <div class="video-frame phone-slideshow phone-slideshow--fit" data-slideshow data-interval="8000" style="--screen-ratio: 72 / 145">
+              <div class="phone-slideshow__viewport">
+                <img class="phone-slideshow__slide is-active" src="assets/project-showcases/crocodile/round.png" alt="Crocodile team round with a word card and timer" loading="lazy" decoding="async" data-i18n-alt="media.crocodileRound">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/crocodile/last-word.png" alt="Crocodile last-word screen after the timer runs out" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.crocodileLastWord">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/crocodile/handoff.png" alt="Crocodile pass-the-phone screen for the next team" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.crocodileHandoff">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/crocodile/freeplay.png" alt="Crocodile free play with a word card" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.crocodileFreeplay">
+              </div>
+              <button class="phone-slideshow__arrow phone-slideshow__arrow--previous" type="button" data-slideshow-previous aria-label="Previous Crocodile screenshot" data-i18n-aria-label="media.crocodilePrevious">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button class="phone-slideshow__arrow phone-slideshow__arrow--next" type="button" data-slideshow-next aria-label="Next Crocodile screenshot" data-i18n-aria-label="media.crocodileNext">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+              </button>
+              <div class="phone-slideshow__dots" aria-hidden="true">
+                <span class="is-active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+          <div class="showcase-copy">
+            <h3 data-i18n="crocodile.name">Crocodile</h3>
+            <p data-i18n="showcase.crocodile">Pick the word packs and set the round length, then pass the phone to the player acting out the word. When time runs out, every team can try to guess the last word.</p>
+          </div>
+        </article>
+
+        <article class="project-showcase reveal" id="it-ate-my-dollar-showcase" style="--delay: 600ms">
+          <div class="showcase-video" role="group" aria-label="It Ate My Dollar screenshots" data-i18n-aria-label="media.dollarSlideshow">
+            <div class="video-frame phone-slideshow phone-slideshow--fit" data-slideshow data-interval="8000" style="--screen-ratio: 9 / 16">
+              <div class="phone-slideshow__viewport">
+                <img class="phone-slideshow__slide is-active" src="assets/project-showcases/it-ate-my-dollar/run.webp" alt="It Ate My Dollar vending machine during a run" loading="lazy" decoding="async" data-i18n-alt="media.dollarRun">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/it-ate-my-dollar/upgrades.webp" alt="It Ate My Dollar upgrade tree and perks" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.dollarUpgrades">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/it-ate-my-dollar/map.webp" alt="It Ate My Dollar map of vending machine locations" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.dollarMap">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/it-ate-my-dollar/boss.webp" alt="It Ate My Dollar Mother Machine boss fight" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.dollarBoss">
+              </div>
+              <button class="phone-slideshow__arrow phone-slideshow__arrow--previous" type="button" data-slideshow-previous aria-label="Previous It Ate My Dollar screenshot" data-i18n-aria-label="media.dollarPrevious">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button class="phone-slideshow__arrow phone-slideshow__arrow--next" type="button" data-slideshow-next aria-label="Next It Ate My Dollar screenshot" data-i18n-aria-label="media.dollarNext">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+              </button>
+              <div class="phone-slideshow__dots" aria-hidden="true">
+                <span class="is-active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+          <div class="showcase-copy">
+            <h3>It Ate My Dollar</h3>
+            <p data-i18n="showcase.dollar">Each punch shakes nearby coils and raises the noise level. When the meter fills up, the guard ends the run.</p>
+            <video class="showcase-preview" src="assets/project-showcases/it-ate-my-dollar/preview.mp4" poster="assets/project-showcases/it-ate-my-dollar/preview.webp" width="1280" height="720" controls playsinline preload="none" aria-label="It Ate My Dollar gameplay preview" data-i18n-aria-label="media.dollarPreview"></video>
+            <a class="project-title__action-chip" href="https://playgama.ai/play/todymo5xhsinal" target="_blank" rel="noopener noreferrer" data-i18n="dollar.playWeb">Play in browser</a>
           </div>
         </article>
 

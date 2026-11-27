@@ -1051,7 +1051,7 @@ svg {
   color: var(--blue);
 }
 
-.project-title span,
+.project-title > span:not(.project-title__action-chip),
 .project-title__action-chip {
   padding: 0.18rem 0.65rem;
   border: 1px solid rgba(59, 130, 246, 0.3);
@@ -1068,9 +1068,13 @@ svg {
   align-items: center;
   text-decoration: none;
   margin-left: auto;
-  border-color: rgba(168, 85, 247, 0.42) !important;
-  color: var(--purple) !important;
-  background: rgba(168, 85, 247, 0.12) !important;
+  border-color: rgba(168, 85, 247, 0.42);
+  color: var(--purple);
+  background: rgba(168, 85, 247, 0.12);
+}
+
+.project-card--pizza .project-title__action-chip {
+  background: transparent;
 }
 
 .project-title__action-chip + .project-title__action-chip {
@@ -1080,13 +1084,12 @@ svg {
 .project-title__action-chip:hover,
 .project-title__action-chip:focus-visible,
 .project-title__action-chip:focus-within {
-  border-color: rgba(96, 165, 250, 0.65) !important;
-  color: #bfdbfe !important;
-  background: rgba(59, 130, 246, 0.18) !important;
+  border-color: rgba(96, 165, 250, 0.65);
+  color: #bfdbfe;
+  background: rgba(59, 130, 246, 0.18);
 }
 
-.project-title__action-chip:focus-visible,
-.project-title__action-chip:focus-within {
+.project-title__action-chip:focus-visible {
   outline: 2px solid rgba(96, 165, 250, 0.9);
   outline-offset: 3px;
 }
@@ -1094,9 +1097,6 @@ svg {
 .project-title__action-chip--pwa {
   isolation: isolate;
   cursor: default;
-  border-color: rgba(34, 197, 94, 0.45) !important;
-  color: #86efac !important;
-  background: rgba(34, 197, 94, 0.12) !important;
 }
 
 .project-title__action-chip--pwa::after {
@@ -1106,6 +1106,13 @@ svg {
   top: 100%;
   width: 14.1rem;
   height: 0.85rem;
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .project-title__action-chip--pwa:hover::after {
+    pointer-events: auto;
+  }
 }
 
 .project-title .project-title__pwa-popover {
@@ -1117,7 +1124,7 @@ svg {
   gap: 0.46rem;
   width: 13.25rem;
   padding: 0.78rem;
-  border: 1px solid rgba(96, 165, 250, 0.22);
+  border: 1px solid rgba(168, 85, 247, 0.42);
   border-radius: 0.8rem;
   color: #d1d5db;
   background: rgba(24, 37, 61, 0.96);
@@ -1128,7 +1135,7 @@ svg {
   opacity: 0;
   pointer-events: none;
   transform: translate(0.2rem, 0.28rem);
-  transition: opacity 180ms ease, transform 180ms ease, border-color 180ms ease;
+  transition: opacity 180ms ease, transform 180ms ease;
 }
 
 .project-title .project-title__pwa-popover strong {
@@ -1143,27 +1150,15 @@ svg {
   font-style: normal;
 }
 
-.project-title .project-title__pwa-popover a {
+.project-title__pwa-popover .project-title__action-chip {
   display: inline-grid;
   justify-self: start;
   place-items: center;
   min-height: 1.95rem;
-  margin-top: 0.14rem;
+  margin: 0.14rem 0 0;
   padding: 0.34rem 0.78rem;
-  border: 1px solid rgba(34, 197, 94, 0.42);
-  border-radius: 999px;
-  color: #bbf7d0;
-  background: rgba(34, 197, 94, 0.12);
   font-size: 0.76rem;
   font-weight: 600;
-  text-decoration: none;
-}
-
-.project-title .project-title__pwa-popover a:hover,
-.project-title .project-title__pwa-popover a:focus-visible {
-  border-color: rgba(96, 165, 250, 0.48);
-  color: #bfdbfe;
-  background: rgba(59, 130, 246, 0.18);
 }
 
 .project-title__action-chip--pwa:hover .project-title__pwa-popover,
@@ -1173,7 +1168,6 @@ svg {
   opacity: 1;
   pointer-events: auto;
   transform: translate(0, 0);
-  border-color: rgba(96, 165, 250, 0.22);
 }
 
 .project-card p {
@@ -1244,7 +1238,8 @@ svg {
   border-radius: 999px;
 }
 
-.project-meta span:nth-child(3)::before {
+.project-meta span:nth-child(3)::before,
+.project-meta span.project-meta__platform::before {
   border-radius: 0.1rem;
   background: transparent;
   box-shadow: inset 0 0 0 2px var(--purple);
@@ -1375,6 +1370,17 @@ svg {
   overflow: hidden;
 }
 
+.phone-slideshow--fit {
+  aspect-ratio: auto;
+}
+
+.phone-slideshow--fit .phone-slideshow__viewport {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  aspect-ratio: var(--screen-ratio);
+}
+
 .phone-slideshow__slide {
   position: absolute;
   inset: 0;
@@ -1493,6 +1499,21 @@ svg {
   color: #cbd5e1;
   font-size: clamp(1rem, 1.55vw, 1.22rem);
   line-height: 1.48;
+}
+
+.showcase-preview {
+  display: block;
+  width: min(100%, 30rem);
+  height: auto;
+  margin: 1.15rem 0 0;
+  border: 1px solid rgba(148, 163, 184, 0.26);
+  border-radius: 1rem;
+  background: #020617;
+}
+
+.showcase-copy > .project-title__action-chip {
+  min-height: 2.25rem;
+  margin: 1rem 0 0;
 }
 
 .process-grid {
@@ -2067,6 +2088,10 @@ svg {
   .showcase-copy {
     max-width: 100%;
     text-align: center;
+  }
+
+  .showcase-preview {
+    margin-inline: auto;
   }
 
   .stats-grid {

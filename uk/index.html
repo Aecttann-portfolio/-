@@ -296,24 +296,25 @@
       </div>
 
       <div class="project-grid">
-        <article class="project-card reveal" tabindex="0">
+        <a class="project-card project-card-link reveal" href="https://play.google.com/store/apps/details?id=com.utg.prostoplayer&amp;hl=uk" target="_blank" rel="noopener noreferrer" aria-labelledby="player-card-title player-store-label" data-i18n-store-link>
           <div class="app-icon has-image">
             <img src="assets/project-icons/prosto-player.png" alt="Іконка застосунку Prosto Player" data-i18n-alt="media.playerIcon">
           </div>
           <div>
             <div class="project-title">
-              <h3>Prosto Player</h3>
+              <h3 id="player-card-title">Prosto Player</h3>
               <span data-i18n="category.featured">Обраний</span>
+              <span class="project-title__action-chip" id="player-store-label">Google Play</span>
             </div>
             <p data-i18n="player.description">Медіаплеєр для Android з IPTV, радіо, VOD, підписками та сценаріями інтенсивного відтворення контенту.</p>
             <div class="tag-row">
-              <span>Java</span><span>Android</span><span data-i18n="tag.media">Медіа</span>
+              <span>Java</span><span>Kotlin</span><span>Android</span><span data-i18n="tag.media">Медіа</span>
             </div>
             <div class="project-meta">
               <span data-i18n="tag.player">Плеєр</span><span>IPTV/VOD</span><span>Android</span>
             </div>
           </div>
-        </article>
+        </a>
 
         <article class="project-card reveal" tabindex="0" style="--delay: 120ms">
           <div class="app-icon has-image">
@@ -361,14 +362,14 @@
             <div class="project-title">
               <h3>Pizza MA</h3>
               <span data-i18n="category.food">Їжа</span>
-              <a class="project-title__action-chip" href="uk/repository-pizza.html" data-i18n-link="repository-pizza.html" aria-label="Відкрити перегляд репозиторію Pizza MA" data-i18n-aria-label="a11y.repository"><span data-i18n="pizza.repository">Відкрити код</span></a>
-              <a class="project-title__action-chip" href="https://appetize.io/app/b_b36w3fxw2e2cil2r5c27hz6sh4" target="_blank" rel="noopener noreferrer" aria-label="Запустити демо Pizza MA на Appetize" data-i18n-aria-label="a11y.demo"><span data-i18n="pizza.demo">Запустити демо</span></a>
+              <a class="project-title__action-chip" href="uk/repository-pizza.html" data-i18n-link="repository-pizza.html" aria-label="Відкрити перегляд репозиторію Pizza MA" data-i18n-aria-label="a11y.repository" data-i18n="pizza.repository">Відкрити код</a>
+              <a class="project-title__action-chip" href="https://appetize.io/app/b_b36w3fxw2e2cil2r5c27hz6sh4" target="_blank" rel="noopener noreferrer" aria-label="Запустити демо Pizza MA на Appetize" data-i18n-aria-label="a11y.demo" data-i18n="pizza.demo">Запустити демо</a>
               <span class="project-title__action-chip project-title__action-chip--pwa" tabindex="0" aria-label="Параметри PWA Pizza MA" data-i18n-aria-label="a11y.pwa">
                 PWA
                 <span class="project-title__pwa-popover" role="tooltip">
                   <strong>Pizza PWA</strong>
                   <em data-i18n="pizza.installable">Застосунок для встановлення на комп’ютер</em>
-                  <a href="./pwa/?install=1" hreflang="en" aria-label="Встановити PWA Pizza MA" data-i18n-aria-label="a11y.install"><span data-i18n="pizza.install">Встановити застосунок</span></a>
+                  <a class="project-title__action-chip" href="./pwa/?install=1" hreflang="en" aria-label="Встановити PWA Pizza MA" data-i18n-aria-label="a11y.install" data-i18n="pizza.install">Встановити застосунок</a>
                 </span>
               </span>
             </div>
@@ -382,9 +383,49 @@
           </div>
         </article>
 
+        <a class="project-card project-card-link reveal" href="https://play.google.com/store/apps/details?id=com.aectann.crocodile&amp;hl=uk" target="_blank" rel="noopener noreferrer" aria-labelledby="crocodile-card-title crocodile-store-label" data-i18n-store-link style="--delay: 480ms">
+          <div class="app-icon has-image">
+            <img src="assets/project-icons/crocodile.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <div class="project-title">
+              <h3 id="crocodile-card-title" data-i18n="crocodile.name">Крокодил</h3>
+              <span data-i18n="category.games">Ігри</span>
+              <span class="project-title__action-chip" id="crocodile-store-label">Google Play</span>
+            </div>
+            <p data-i18n="crocodile.description">Гра для компанії, у якій українські слова показують жестами. Можна грати командами на час або відгадувати по черзі без таймера й рахунку.</p>
+            <div class="tag-row">
+              <span>KMP</span><span>Compose</span>
+            </div>
+            <div class="project-meta">
+              <span class="project-meta__platform">Android &amp; iOS</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card project-card-link reveal" href="https://play.google.com/store/apps/details?id=com.aectann.itatemydollar&amp;hl=uk" target="_blank" rel="noopener noreferrer" aria-labelledby="dollar-card-title dollar-store-label" data-i18n-store-link style="--delay: 600ms">
+          <div class="app-icon has-image">
+            <img src="assets/project-icons/it-ate-my-dollar.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <div class="project-title">
+              <h3 id="dollar-card-title">It Ate My Dollar</h3>
+              <span data-i18n="category.games">Ігри</span>
+              <span class="project-title__action-chip" id="dollar-store-label">Google Play</span>
+            </div>
+            <p data-i18n="dollar.description">Автомат з’їв твій останній долар. Вибивай снеки з полиць, продавай їх і витрачай виручку на поліпшення між раундами.</p>
+            <div class="tag-row">
+              <span>Unity</span><span>C#</span><span>Clicker</span>
+            </div>
+            <div class="project-meta">
+              <span class="project-meta__platform">Cross platform</span><span>WebGL</span>
+            </div>
+          </div>
+        </a>
+
         <article class="project-card project-card--centered reveal" tabindex="0" style="--delay: 480ms">
           <div class="app-icon has-image">
-            <img src="assets/project-icons/classic-games.png" alt="Іконка застосунку Classic Games" data-i18n-alt="media.gamesIcon">
+            <img src="assets/project-icons/classic-games.png" alt="Іконка гри Ironroost" data-i18n-alt="media.gamesIcon">
           </div>
           <div>
             <div class="project-title">
@@ -396,7 +437,7 @@
               <span data-i18n="games.ticTacToe">Хрестики-нулики</span><span data-i18n="games.snake">Змійка</span><span data-i18n="games.tanks">Танчики 1990</span>
             </div>
             <div class="project-meta">
-              <span data-i18n="category.games">Ігри</span><span data-i18n="games.arcade">Аркади</span><span>Android</span>
+              <span data-i18n="category.games">Ігри</span><span data-i18n="games.arcade">Аркади</span><span>Android &amp; iOS</span>
             </div>
           </div>
         </article>
@@ -490,6 +531,66 @@
           <div class="showcase-copy">
             <h3 data-i18n="showcase.pizzaTitle">Плавність анімацій — запорука успіху</h3>
             <p data-i18n="showcase.pizza">Застосунок для замовлення піци веде користувача від каталогу до вибору позицій і оформлення. Основний акцент — швидкодія застосунку, анімації, зрозумілі деталі продукту та простий шлях до замовлення.</p>
+          </div>
+        </article>
+
+        <article class="project-showcase reveal" id="crocodile-showcase" style="--delay: 480ms">
+          <div class="showcase-video" role="group" aria-label="Знімки екрана гри «Крокодил»" data-i18n-aria-label="media.crocodileSlideshow">
+            <div class="video-frame phone-slideshow phone-slideshow--fit" data-slideshow data-interval="8000" style="--screen-ratio: 72 / 145">
+              <div class="phone-slideshow__viewport">
+                <img class="phone-slideshow__slide is-active" src="assets/project-showcases/crocodile/round.png" alt="Командний раунд «Крокодила» зі словом і таймером" loading="lazy" decoding="async" data-i18n-alt="media.crocodileRound">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/crocodile/last-word.png" alt="Екран останнього слова після завершення часу" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.crocodileLastWord">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/crocodile/handoff.png" alt="Передача телефона наступній команді" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.crocodileHandoff">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/crocodile/freeplay.png" alt="Картка зі словом у режимі вільної гри" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.crocodileFreeplay">
+              </div>
+              <button class="phone-slideshow__arrow phone-slideshow__arrow--previous" type="button" data-slideshow-previous aria-label="Попередній знімок екрана гри «Крокодил»" data-i18n-aria-label="media.crocodilePrevious">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button class="phone-slideshow__arrow phone-slideshow__arrow--next" type="button" data-slideshow-next aria-label="Наступний знімок екрана гри «Крокодил»" data-i18n-aria-label="media.crocodileNext">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+              </button>
+              <div class="phone-slideshow__dots" aria-hidden="true">
+                <span class="is-active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+          <div class="showcase-copy">
+            <h3 data-i18n="crocodile.name">Крокодил</h3>
+            <p data-i18n="showcase.crocodile">Обираєш набори слів і тривалість раунду, а телефон передаєш тому, хто показує. Коли час спливає, останнє слово можуть відгадати всі команди.</p>
+          </div>
+        </article>
+
+        <article class="project-showcase reveal" id="it-ate-my-dollar-showcase" style="--delay: 600ms">
+          <div class="showcase-video" role="group" aria-label="Знімки екрана It Ate My Dollar" data-i18n-aria-label="media.dollarSlideshow">
+            <div class="video-frame phone-slideshow phone-slideshow--fit" data-slideshow data-interval="8000" style="--screen-ratio: 9 / 16">
+              <div class="phone-slideshow__viewport">
+                <img class="phone-slideshow__slide is-active" src="assets/project-showcases/it-ate-my-dollar/run.webp" alt="Торговий автомат під час раунду It Ate My Dollar" loading="lazy" decoding="async" data-i18n-alt="media.dollarRun">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/it-ate-my-dollar/upgrades.webp" alt="Дерево поліпшень і бонуси перед раундом" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.dollarUpgrades">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/it-ate-my-dollar/map.webp" alt="Мапа з розташуванням торгових автоматів" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.dollarMap">
+                <img class="phone-slideshow__slide" src="assets/project-showcases/it-ate-my-dollar/boss.webp" alt="Бій із фінальним автоматом Mother Machine" loading="lazy" decoding="async" aria-hidden="true" data-i18n-alt="media.dollarBoss">
+              </div>
+              <button class="phone-slideshow__arrow phone-slideshow__arrow--previous" type="button" data-slideshow-previous aria-label="Попередній знімок екрана It Ate My Dollar" data-i18n-aria-label="media.dollarPrevious">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button class="phone-slideshow__arrow phone-slideshow__arrow--next" type="button" data-slideshow-next aria-label="Наступний знімок екрана It Ate My Dollar" data-i18n-aria-label="media.dollarNext">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+              </button>
+              <div class="phone-slideshow__dots" aria-hidden="true">
+                <span class="is-active"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+          <div class="showcase-copy">
+            <h3>It Ate My Dollar</h3>
+            <p data-i18n="showcase.dollar">Що ближче б’єш до спіралі зі снеками, то сильніше вона розгойдується. Кожен удар додає шуму. Якщо шкала заповниться, охоронець перерве раунд.</p>
+            <video class="showcase-preview" src="assets/project-showcases/it-ate-my-dollar/preview.mp4" poster="assets/project-showcases/it-ate-my-dollar/preview.webp" width="1280" height="720" controls playsinline preload="none" aria-label="Відео ігрового процесу It Ate My Dollar" data-i18n-aria-label="media.dollarPreview"></video>
+            <a class="project-title__action-chip" href="https://playgama.ai/play/todymo5xhsinal" target="_blank" rel="noopener noreferrer" data-i18n="dollar.playWeb">Грати в браузері</a>
           </div>
         </article>
 

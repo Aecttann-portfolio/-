@@ -3,6 +3,7 @@
 
   const supportedLanguages = ["en", "uk"];
   const siteRoot = new URL("./", document.currentScript.src);
+  const filePreview = siteRoot.protocol === "file:";
   const sourceLanguage = document.documentElement.lang;
   let initialized = false;
 
@@ -42,8 +43,23 @@
     const url = new URL(path, siteRoot);
     const relativePath = url.pathname.slice(siteRoot.pathname.length).replace(/^(en|uk)(\/|$)/, "");
     const localePrefix = locale === "uk" ? "uk/" : "";
-    url.pathname = `${siteRoot.pathname}${localePrefix}${relativePath === "index.html" ? "" : relativePath}`;
+    const page = relativePath === "index.html" && !filePreview ? "" : relativePath;
+    url.pathname = `${siteRoot.pathname}${localePrefix}${page}`;
     url.searchParams.delete("lang");
+    return url;
+  };
+
+  const languageUrl = (locale) => {
+    const current = new URL(window.location.href);
+    if (filePreview) {
+      current.searchParams.set("lang", locale);
+      return current;
+    }
+
+    const url = localizedUrl(pagePath(), locale);
+    url.search = current.search;
+    url.searchParams.delete("lang");
+    url.hash = current.hash;
     return url;
   };
 
@@ -51,11 +67,7 @@
     document.querySelectorAll("[data-language]").forEach((link) => {
       const locale = link.dataset.language;
       if (!isSupported(locale)) return;
-      const url = localizedUrl(pagePath(), locale);
-      url.search = window.location.search;
-      url.searchParams.delete("lang");
-      url.hash = window.location.hash;
-      link.href = url.href;
+      link.href = languageUrl(locale).href;
       if (locale === language) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     });
@@ -85,7 +97,7 @@
       link.href = url.href;
     });
     const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) {
+    if (canonical && !filePreview) {
       const url = new URL(localizedUrl(pagePath(), language).pathname, canonical.href);
       canonical.href = url.href;
     }
@@ -96,11 +108,7 @@
     if (!isSupported(nextLanguage)) return;
     const previousLanguage = language;
     language = nextLanguage;
-    const url = localizedUrl(pagePath(), language);
-    url.search = window.location.search;
-    url.searchParams.delete("lang");
-    url.hash = window.location.hash;
-    window.history.replaceState(window.history.state, "", url.href);
+    window.history.replaceState(window.history.state, "", languageUrl(language).href);
     applyTranslations();
     if (language !== previousLanguage) {
       document.dispatchEvent(new CustomEvent("localechange", { detail: { language } }));
