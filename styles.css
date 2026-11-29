@@ -1885,6 +1885,13 @@ svg {
   line-height: 1.65;
 }
 
+.contact-email a {
+  color: inherit;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .location {
   display: inline-flex;
   align-items: center;
